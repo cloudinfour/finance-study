@@ -239,69 +239,69 @@
       options: ["1 年后收到的 100 万", "10 年后收到的 100 万", "30 年后收到的 100 万"], answer: 2, explain: "现金流越远，对折现率越敏感：30 年后的降幅约 25%，1 年后的只有约 1%。" },
 
     // ---- 单元练习：单选 ----
-    { id: "U01-MC-01", type: "mc", kp: "QM-1", diff: 1,
+    { id: "U01-MC-01", lesson: "U01-L05", type: "mc", kp: "QM-1", diff: 1,
       stem: "下面哪种存款的有效年利率最高？",
       options: ["名义年利率 6.0%，按月复利", "6.1%，按年复利", "两者相同"], answer: 0,
       explain: "6% 按月复利：EAR = (1 + 0.005)<sup>12</sup> − 1 ≈ 6.17%，比 6.1% 高。B 只看名义数字、忽略了复利频率；C 误以为名义利率接近就等于实际接近。" },
-    { id: "U01-MC-02", type: "mc", kp: "QM-1", diff: 2,
+    { id: "U01-MC-02", lesson: "U01-L09", type: "mc", kp: "QM-1", diff: 2,
       stem: "信用卡账单 12,000 元分 12 期，每期还本金 1,000 元，另收手续费 72 元（= 12,000 × 0.6%）。实际的有效年利率最接近：",
       options: ["7.2%", "13.0%", "13.8%"], answer: 2,
       explain: "现金流：今天 +12,000，之后每月 −1,072，共 12 期。解得月利率 ≈ 1.086%，EAR = 1.01086<sup>12</sup> − 1 ≈ 13.8%。A 是营销口径（0.6% × 12），忽略了本金在递减；B 是名义年化，忽略了复利。" },
-    { id: "U01-MC-03", type: "mc", kp: "QM-1", diff: 1,
+    { id: "U01-MC-03", lesson: "U01-L04", type: "mc", kp: "QM-1", diff: 1,
       stem: "按 72 法则，年化 8% 的投资大约多少年翻倍？",
-      options: ["6 年", "9 年", "12 年"], answer: 1, explain: "72 ÷ 8 = 9。精确值是 ln2 ÷ ln1.08 ≈ 9.01 年。" },
-    { id: "U01-MC-04", type: "mc", kp: "QM-1", diff: 1,
+      options: ["6 年", "9 年", "12 年"], answer: 1, explain: "72 ÷ 8 = 9。精确值是 ln2 ÷ ln1.08 ≈ 9.01 年。6 年对应约 12%，12 年对应约 6%。" },
+    { id: "U01-MC-04", lesson: "U01-L07", type: "mc", kp: "QM-1", diff: 1,
       stem: "每期支付额、利率、期数都相同时，期初年金的现值等于：",
       options: ["普通年金现值 × (1 + r)", "普通年金现值 ÷ (1 + r)", "普通年金现值"], answer: 0,
-      explain: "期初年金的每笔钱都早一期到账，所以每笔都少折现一期，整体等于普通年金现值乘以 (1 + r)。" },
-    { id: "U01-MC-05", type: "mc", kp: "QM-1", diff: 2,
+      explain: "期初年金的每笔钱都早一期到账，所以每笔都少折现一期，整体等于普通年金现值乘以 (1 + r)。除法会把收款推迟一期，直接照搬原值则忽略了时间差。" },
+    { id: "U01-MC-05", lesson: "U01-L03", type: "mc", kp: "QM-1", diff: 2,
       stem: "同一发行人、同一期限的两只债券，一只交投清淡，另一只交易活跃。清淡的那只收益率更高，主要是因为：",
       options: ["违约风险溢价", "流动性溢价", "期限溢价"], answer: 1,
       explain: "发行人相同，违约风险就相同；期限相同，期限溢价也相同。差异来自「想卖时可能卖不掉、只能折价卖」，也就是流动性溢价。" },
-    { id: "U01-MC-06", type: "mc", kp: "QM-1", diff: 2,
+    { id: "U01-MC-06", lesson: "U01-L07", type: "mc", kp: "QM-1", diff: 2,
       stem: "某优先股每年年末支付 5 元股息，永续支付。要求回报率 8% 时，它的价值是：",
-      options: ["40.0 元", "62.5 元", "67.5 元"], answer: 1,
+      options: ["40.0 元", "67.5 元", "62.5 元"], answer: 2,
       explain: "永续年金现值 = 5 ÷ 0.08 = 62.5。67.5 是把它误当成期初支付（62.5 × 1.08）；40 是用 5 × 8 算的，属于概念错误。" },
-    { id: "U01-MC-07", type: "mc", kp: "QM-1", diff: 2,
+    { id: "U01-MC-07", lesson: "U01-L03", type: "mc", kp: "QM-1", diff: 2,
       stem: "名义利率 5%，通胀率 3%。用费雪关系<b>精确</b>计算，实际利率是：",
-      options: ["2.00%", "1.94%", "8.15%"], answer: 1,
+      options: ["1.94%", "2.00%", "8.15%"], answer: 0,
       explain: "1.05 ÷ 1.03 − 1 ≈ 1.94%。2% 是近似值（5% − 3%）；8.15% 是把两者乘到一起了，方向错误。" },
-    { id: "U01-MC-08", type: "mc", kp: "QM-1", diff: 2,
+    { id: "U01-MC-08", lesson: "U01-L06", type: "mc", kp: "QM-1", diff: 2,
       stem: "【读代码】下面代码的输出最接近：<pre>cfs = [100, 100]\nr = 0.1\nprint(sum(cf / (1 + r) ** t\n          for t, cf in enumerate(cfs)))</pre>",
       options: ["181.82", "190.91", "200.00"], answer: 1,
-      explain: "enumerate 从 t = 0 开始：第一笔是今天的钱，不折现，得 100；第二笔折现一期，得 90.91。合计 190.91。这正好对应「期初支付」的时间约定。" },
-    { id: "U01-MC-09", type: "mc", kp: "QM-1", diff: 2,
+      explain: "enumerate 从 t = 0 开始：第一笔是今天的钱，不折现，得 100；第二笔折现一期，得 90.91。合计 190.91。181.82 把两笔钱都折现了一期，200 则完全没有折现。" },
+    { id: "U01-MC-09", lesson: "U01-L05", type: "mc", kp: "QM-1", diff: 2,
       stem: "一笔贷款宣传「月利率 1%」。下面哪个说法正确？",
-      options: ["有效年利率是 12%", "有效年利率约 12.68%", "名义年利率约 12.68%"], answer: 1,
+      options: ["有效年利率是 12%", "名义年利率约 12.68%", "有效年利率约 12.68%"], answer: 2,
       explain: "名义年利率 = 1% × 12 = 12%；有效年利率 = 1.01<sup>12</sup> − 1 ≈ 12.68%。" },
-    { id: "U01-MC-10", type: "mc", kp: "QM-1", diff: 3,
+    { id: "U01-MC-10", lesson: "U01-L08", type: "mc", kp: "QM-1", diff: 3,
       stem: "强力球开奖时，假设长期国债利率突然从 4.4% 升到 6%，一次性领取金额仍是 9.976 亿美元。按市场利率折现，理性的中奖者应该：",
-      options: ["更倾向于选年金", "更倾向于一次性领取", "两者无差别"], answer: 1,
+      options: ["更倾向于一次性领取", "更倾向于选年金", "两者无差别"], answer: 0,
       explain: "用 6% 折现时，年金现值约 8.06 亿，低于 9.976 亿，所以一次性领取更有利。利率越高，远期现金流越不值钱。" },
 
     // ---- 案例组题 ----
-    { id: "U01-CS-01", type: "mc", caseId: "U01-CASE-A", kp: "QM-1", diff: 1,
-      stem: "领法 ② 属于哪种现金流？", options: ["普通年金", "期初年金", "增长年金"], answer: 1,
-      explain: "每年年初领取，金额不变，所以是期初年金。" },
-    { id: "U01-CS-02", type: "mc", caseId: "U01-CASE-A", kp: "QM-1", diff: 2,
-      stem: "折现率 5% 时，领法 ② 的现值约为：", options: ["498.5 万元", "523.4 万元", "800.0 万元"], answer: 1,
+    { id: "U01-CS-01", lesson: "U01-L07", type: "mc", caseId: "U01-CASE-A", kp: "QM-1", diff: 1,
+      stem: "领法 ② 属于哪种现金流？", options: ["普通年金", "增长年金", "期初年金"], answer: 2,
+      explain: "每年年初领取，金额不变，所以是期初年金。普通年金在期末付，增长年金的金额会变。" },
+    { id: "U01-CS-02", lesson: "U01-L07", type: "mc", caseId: "U01-CASE-A", kp: "QM-1", diff: 2,
+      stem: "折现率 5% 时，领法 ② 的现值约为：", options: ["523.4 万元", "498.5 万元", "800.0 万元"], answer: 0,
       explain: "40 × [1 − 1.05<sup>−20</sup>] ÷ 0.05 × 1.05 ≈ 523.4 万。498.5 万是漏乘了 (1 + r)，当成了普通年金；800 万是直接相加的「类型错误」。" },
-    { id: "U01-CS-03", type: "mc", caseId: "U01-CASE-A", kp: "QM-1", diff: 3,
+    { id: "U01-CS-03", lesson: "U01-L08", type: "mc", caseId: "U01-CASE-A", kp: "QM-1", diff: 3,
       stem: "让两种领法现值相等的隐含利率约为：", options: ["4.0%", "5.6%", "8.0%"], answer: 1,
       explain: "解方程 40 × 期初年金系数(r, 20) = 500，得 r ≈ 5.6%。也就是说，如果你的机会成本低于 5.6%，选年金更划算。" },
 
     // ---- 计算题 ----
-    { id: "U01-NUM-01", type: "num", kp: "QM-1", diff: 2,
+    { id: "U01-NUM-01", lesson: "U01-L09", type: "num", kp: "QM-1", diff: 2,
       stem: "贷款 120 万元，30 年，年利率 4.1%，按月等额本息还款。月供是多少元？（保留整数）",
       answer: 5798.38, tol: 1, unit: "元",
       explain: "月利率 i = 0.041 ÷ 12，n = 360。PMT = 1,200,000 × i ÷ [1 − (1 + i)<sup>−360</sup>] ≈ 5,798 元。" },
-    { id: "U01-NUM-02", type: "num", kp: "QM-1", diff: 2,
+    { id: "U01-NUM-02", lesson: "U01-L05", type: "num", kp: "QM-1", diff: 2,
       stem: "名义年利率 6.4%，按月复利。有效年利率是多少？（单位 %，保留两位小数）",
       answer: 6.591, tol: 0.01, unit: "%",
       explain: "(1 + 0.064 ÷ 12)<sup>12</sup> − 1 ≈ 6.59%。" },
 
     // ---- 开放题 ----
-    { id: "U01-OPEN-01", type: "open", kp: "QM-1", diff: 3,
+    { id: "U01-OPEN-01", lesson: "U01-L10", type: "open", kp: "QM-1", diff: 3,
       stem: "<b>年金险体检</b>（产品为虚构）：宣传语是「每年交 10 万，交 10 年；第 11 年起每年领 4 万，领 40 年，累计领取 160 万，是本金的 1.6 倍！」<br>① 它的真实年化收益率大约是多少？② 应该拿什么来跟它比较？③ 还需要了解哪些条款？",
       reference: "① 现金流是：第 0–9 年每年 −10 万，第 10–49 年每年 +4 万。解出隐含利率约 <b>2.0%</b>（周末代码实验里可以用 <code>solve_rate</code> 验证）。「1.6 倍」犯的正是本课说的类型错误：把 50 年里的钱直接相加。<br>② 跟同期限的无风险利率（长期国债）比。两者的差额，就是你为保障功能、资金锁定和销售费用付出的代价。<br>③ 身故怎么处理、退保损失、能否领到终身、有没有分红及是否保证。" }
   ],
@@ -309,26 +309,26 @@
   terms: [
     { id: "T-TVM", lesson: "U01-L02", en: "time value of money (TVM)", zh: "货币时间价值", def_en: "Money today is worth more than the same amount later, because it can earn a return in the meantime.", def_zh: "今天的钱可以投资生息，所以比未来同额的钱更值钱。", ex: "The jackpot headline ignores the time value of money." },
     { id: "T-COMPOUNDING", lesson: "U01-L02", en: "compounding", zh: "复利", def_en: "Earning return on previously earned return.", def_zh: "利息本身也继续生息。", confuse: "simple interest（单利）", ex: "Compounding turns small rate gaps into big wealth gaps." },
-    { id: "T-DISCOUNTING", lesson: "U01-L02", en: "discounting", zh: "折现", def_en: "Converting future amounts into present value.", def_zh: "把未来的金额换算成今天的价值。", confuse: "discount（商品打折）" },
-    { id: "T-INTEREST-RATE", lesson: "U01-L03", en: "interest rate", zh: "利率", def_en: "The price of exchanging money across time.", def_zh: "在不同时点之间交换资金的价格。", confuse: "discount rate" },
-    { id: "T-REAL-RF", lesson: "U01-L03", en: "real risk-free rate", zh: "实际无风险利率", def_en: "The pure time-preference rate, with no inflation and no risk.", def_zh: "不含通胀和风险的纯时间价格。", confuse: "nominal risk-free rate（名义无风险利率）" },
-    { id: "T-INFL-PREM", lesson: "U01-L03", en: "inflation premium", zh: "通胀溢价", def_en: "Extra return demanded for the expected loss of purchasing power.", def_zh: "为补偿预期的购买力损失而多要求的回报。" },
-    { id: "T-DEFAULT-PREM", lesson: "U01-L03", en: "default risk premium", zh: "违约风险溢价", def_en: "Extra return for the chance the borrower fails to pay.", def_zh: "为补偿借款人可能违约而多要求的回报。", confuse: "credit spread（信用利差）" },
-    { id: "T-LIQ-PREM", lesson: "U01-L03", en: "liquidity premium", zh: "流动性溢价", def_en: "Extra return for the difficulty of selling quickly at fair value.", def_zh: "为补偿难以按公允价格快速卖出而多要求的回报。" },
-    { id: "T-MAT-PREM", lesson: "U01-L03", en: "maturity premium", zh: "期限溢价", def_en: "Extra return for longer-dated debt that is more sensitive to rate changes.", def_zh: "期限越长、价格对利率越敏感，因此多要求的回报。" },
-    { id: "T-FV", lesson: "U01-L04", en: "future value (FV)", zh: "终值", def_en: "The value of a sum at a later date after compounding.", def_zh: "一笔钱复利到未来某个时点的价值。" },
-    { id: "T-CONT-COMP", lesson: "U01-L04", en: "continuous compounding", zh: "连续复利", def_en: "Compounding infinitely often; the growth factor is e^(rt).", def_zh: "复利次数趋于无穷，增长因子为 e 的 rt 次方。" },
-    { id: "T-STATED-RATE", lesson: "U01-L05", en: "stated annual rate", zh: "名义年利率", def_en: "A quoted yearly rate that ignores intra-year compounding.", def_zh: "报价用的年利率，不考虑一年内的复利。", confuse: "EAR" },
-    { id: "T-EAR", lesson: "U01-L05", en: "effective annual rate (EAR)", zh: "有效年利率", def_en: "The yearly rate including the effect of compounding.", def_zh: "把复利算进去之后的真实年利率。", formula: "EAR = (1 + r/m)^m − 1", confuse: "stated annual rate" },
-    { id: "T-PV", lesson: "U01-L06", en: "present value (PV)", zh: "现值", def_en: "Today's value of a future cash flow after discounting.", def_zh: "未来现金流折现到今天的价值。", confuse: "face value（面值）" },
-    { id: "T-DISCOUNT-RATE", lesson: "U01-L06", en: "discount rate", zh: "折现率", def_en: "The rate used to bring future cash flows to the present.", def_zh: "把未来现金流换算成现值时使用的利率。", confuse: "interest rate" },
-    { id: "T-OPP-COST", lesson: "U01-L06", en: "opportunity cost", zh: "机会成本", def_en: "The return given up on the best alternative use of the funds.", def_zh: "放弃的最佳替代用途所能带来的回报。", confuse: "sunk cost（沉没成本）" },
-    { id: "T-ORD-ANNUITY", lesson: "U01-L07", en: "ordinary annuity", zh: "普通年金", def_en: "Equal payments at the end of each period.", def_zh: "每期期末等额支付。", confuse: "annuity due" },
-    { id: "T-ANNUITY-DUE", lesson: "U01-L07", en: "annuity due", zh: "期初年金", def_en: "Equal payments at the start of each period.", def_zh: "每期期初等额支付。", confuse: "ordinary annuity" },
-    { id: "T-PERPETUITY", lesson: "U01-L07", en: "perpetuity", zh: "永续年金", def_en: "Equal payments that continue forever.", def_zh: "永远持续的等额支付。", formula: "PV = A / r" },
-    { id: "T-GROWING-ANNUITY", lesson: "U01-L07", en: "growing annuity", zh: "增长年金", def_en: "Payments that grow at a constant rate for a set number of periods.", def_zh: "按固定增长率增长、持续一定期数的支付。", confuse: "growing perpetuity（增长永续年金）" },
-    { id: "T-AMORTIZING", lesson: "U01-L09", en: "amortizing loan", zh: "分期摊还贷款（等额本息）", def_en: "A loan repaid by level payments covering both interest and principal.", def_zh: "每期还款额相同，同时偿还利息和本金的贷款。", confuse: "equal-principal loan（等额本金）" },
-    { id: "T-PREPAYMENT", lesson: "U01-L09", en: "prepayment", zh: "提前还款", def_en: "Repaying loan principal ahead of schedule.", def_zh: "在约定时间之前偿还贷款本金。" }
+    { id: "T-DISCOUNTING", lesson: "U01-L02", en: "discounting", zh: "折现", def_en: "Converting future amounts into present value.", def_zh: "把未来的金额换算成今天的价值。", confuse: "discount（商品打折）", ex: "Discounting lets us compare payments due on different dates." },
+    { id: "T-INTEREST-RATE", lesson: "U01-L03", en: "interest rate", zh: "利率", def_en: "The price of exchanging money across time.", def_zh: "在不同时点之间交换资金的价格。", confuse: "discount rate", ex: "The loan has a fixed interest rate for five years." },
+    { id: "T-REAL-RF", lesson: "U01-L03", en: "real risk-free rate", zh: "实际无风险利率", def_en: "The pure time-preference rate, with no inflation and no risk.", def_zh: "不含通胀和风险的纯时间价格。", confuse: "nominal risk-free rate（名义无风险利率）", ex: "We used a real risk-free rate to value inflation-adjusted payments." },
+    { id: "T-INFL-PREM", lesson: "U01-L03", en: "inflation premium", zh: "通胀溢价", def_en: "Extra return demanded for the expected loss of purchasing power.", def_zh: "为补偿预期的购买力损失而多要求的回报。", ex: "The inflation premium rose as expected inflation increased." },
+    { id: "T-DEFAULT-PREM", lesson: "U01-L03", en: "default risk premium", zh: "违约风险溢价", def_en: "Extra return for the chance the borrower fails to pay.", def_zh: "为补偿借款人可能违约而多要求的回报。", confuse: "credit spread（信用利差）", ex: "The lender added a default risk premium to the quoted rate." },
+    { id: "T-LIQ-PREM", lesson: "U01-L03", en: "liquidity premium", zh: "流动性溢价", def_en: "Extra return for the difficulty of selling quickly at fair value.", def_zh: "为补偿难以按公允价格快速卖出而多要求的回报。", ex: "Investors demanded a liquidity premium for the thinly traded bond." },
+    { id: "T-MAT-PREM", lesson: "U01-L03", en: "maturity premium", zh: "期限溢价", def_en: "Extra return for longer-dated debt that is more sensitive to rate changes.", def_zh: "期限越长、价格对利率越敏感，因此多要求的回报。", ex: "The analyst estimated a maturity premium for the longer loan." },
+    { id: "T-FV", lesson: "U01-L04", en: "future value (FV)", zh: "终值", def_en: "The value of a sum at a later date after compounding.", def_zh: "一笔钱复利到未来某个时点的价值。", ex: "What is the future value of this deposit after five years?" },
+    { id: "T-CONT-COMP", lesson: "U01-L04", en: "continuous compounding", zh: "连续复利", def_en: "Compounding infinitely often; the growth factor is e^(rt).", def_zh: "复利次数趋于无穷，增长因子为 e 的 rt 次方。", ex: "The model assumes continuous compounding." },
+    { id: "T-STATED-RATE", lesson: "U01-L05", en: "stated annual rate", zh: "名义年利率", def_en: "A quoted yearly rate that ignores intra-year compounding.", def_zh: "报价用的年利率，不考虑一年内的复利。", confuse: "EAR", ex: "The stated annual rate excludes the effect of monthly compounding." },
+    { id: "T-EAR", lesson: "U01-L05", en: "effective annual rate (EAR)", zh: "有效年利率", def_en: "The yearly rate including the effect of compounding.", def_zh: "把复利算进去之后的真实年利率。", formula: "EAR = (1 + r/m)^m − 1", confuse: "stated annual rate", ex: "Compare the two loans using their effective annual rates." },
+    { id: "T-PV", lesson: "U01-L06", en: "present value (PV)", zh: "现值", def_en: "Today's value of a future cash flow after discounting.", def_zh: "未来现金流折现到今天的价值。", confuse: "face value（面值）", ex: "The present value of the next ten payments is shown below." },
+    { id: "T-DISCOUNT-RATE", lesson: "U01-L06", en: "discount rate", zh: "折现率", def_en: "The rate used to bring future cash flows to the present.", def_zh: "把未来现金流换算成现值时使用的利率。", confuse: "interest rate", ex: "A higher discount rate reduces the value of future receipts." },
+    { id: "T-OPP-COST", lesson: "U01-L06", en: "opportunity cost", zh: "机会成本", def_en: "The return given up on the best alternative use of the funds.", def_zh: "放弃的最佳替代用途所能带来的回报。", confuse: "sunk cost（沉没成本）", ex: "The interest I could have earned is an opportunity cost." },
+    { id: "T-ORD-ANNUITY", lesson: "U01-L07", en: "ordinary annuity", zh: "普通年金", def_en: "Equal payments at the end of each period.", def_zh: "每期期末等额支付。", confuse: "annuity due", ex: "Equal payments at each month-end form an ordinary annuity." },
+    { id: "T-ANNUITY-DUE", lesson: "U01-L07", en: "annuity due", zh: "期初年金", def_en: "Equal payments at the start of each period.", def_zh: "每期期初等额支付。", confuse: "ordinary annuity", ex: "Rent paid at the start of each month is an annuity due." },
+    { id: "T-PERPETUITY", lesson: "U01-L07", en: "perpetuity", zh: "永续年金", def_en: "Equal payments that continue forever.", def_zh: "永远持续的等额支付。", formula: "PV = A / r", ex: "We modeled the constant annual payment as a perpetuity." },
+    { id: "T-GROWING-ANNUITY", lesson: "U01-L07", en: "growing annuity", zh: "增长年金", def_en: "Payments that grow at a constant rate for a set number of periods.", def_zh: "按固定增长率增长、持续一定期数的支付。", confuse: "growing perpetuity（增长永续年金）", ex: "The lease payments rise by 2% a year, forming a growing annuity." },
+    { id: "T-AMORTIZING", lesson: "U01-L09", en: "amortizing loan", zh: "分期摊还贷款（等额本息）", def_en: "A loan repaid by level payments covering both interest and principal.", def_zh: "每期还款额相同，同时偿还利息和本金的贷款。", confuse: "equal-principal loan（等额本金）", ex: "Each payment on the amortizing loan reduces the outstanding balance." },
+    { id: "T-PREPAYMENT", lesson: "U01-L09", en: "prepayment", zh: "提前还款", def_en: "Repaying loan principal ahead of schedule.", def_zh: "在约定时间之前偿还贷款本金。", ex: "Check the contract for a prepayment fee." }
   ],
 
   cards: [
@@ -410,3 +410,97 @@
   ],
   refs: "参考书 [1]《投资学精要》中关于利率决定因素与复利的内容"
 };
+// GENERATED VOCABULARY
+;{
+const words={
+ "T-TVM": [
+  "/ˈtaɪm ˈvælju əv ˈmʌni/",
+  "比较不同日期的收款，要先把它们移到同一天。若年回报率为 5%，今天的 100 元和一年后确定收到的 105 元等值。不能直接用两张支票的面额判断哪张更值钱。"
+ ],
+ "T-COMPOUNDING": [
+  "/kəmˈpaʊndɪŋ/",
+  "上一期产生的利息也加入下一期的计息本金。100 元按年利率 10% 连存两年，第二年利息为 11 元，到期共 121 元。若每年取走利息且不再投资，合计只有 120 元。"
+ ],
+ "T-DISCOUNTING": [
+  "/ˈdɪskaʊntɪŋ/",
+  "把未来现金流按要求回报率换成估值日的等值金额。两年后收 121 元，按每年 10% 折现，今天值 100 元。多笔收款要按各自的期限分别折算。"
+ ],
+ "T-INTEREST-RATE": [
+  "/ˈɪntɹəst ˈɹeɪt/",
+  "每一单位本金在约定期间内的资金价格。借 1 万元一年付息 400 元，若期末才还本且无其他费用，年利率为 4%。比较报价前要统一期间和计息频率。"
+ ],
+ "T-REAL-RF": [
+  "/ˈɹil ɹɪsk fɹi ˈɹeɪt/",
+  "剔除通胀影响、假定没有违约风险时，推迟消费所获得的购买力补偿。名义无风险利率 5%、预期通胀 3% 时，事前实际利率约为 1.94%。事后结果还取决于真实通胀。"
+ ],
+ "T-INFL-PREM": [
+  "/ˌɪnˈfleɪʃən ˈpɹimiəm/",
+  "出借人预计还款时货币购买力下降，因而在名义利率中要求的补偿。若实际回报要求不变，预期通胀从 2% 升到 3%，名义利率通常也会上移。市场价差还可能包含通胀不确定性的补偿。"
+ ],
+ "T-DEFAULT-PREM": [
+  "/dɪˈfɔlt ɹɪsk ˈpɹimiəm/",
+  "资金提供者因借款人可能不能足额按时偿付而要求的额外回报。比较同币种同期限的债券时，信用较弱者往往需要提供更高收益率。观察到的全部利差还包含流动性等因素。"
+ ],
+ "T-LIQ-PREM": [
+  "/lɪˈkwɪdəti ˈpɹimiəm/",
+  "持有人可能无法迅速按合理价格卖出资产，因此要求的额外回报。两只信用相近的债券中，成交稀少、买卖价差大的那只可能更便宜。它与发行人能否还款是两个问题。"
+ ],
+ "T-MAT-PREM": [
+  "/məˈtʃʊɹəti ˈpɹimiəm/",
+  "持有较长期资产，相对于滚动持有短期资产所要求的额外补偿。长期债券价格通常对利率变动更敏感。长短利差还包含未来短期利率预期，不能直接当作期限溢价，期限溢价也可能为负。"
+ ],
+ "T-FV": [
+  "/ˈfjutʃɝ ˈvælju/",
+  "把一笔钱按指定利率累积到未来某个日期的金额。今天投入 1 万元，年复利 5%，两年后终值为 11,025 元，其中本金为 1 万元。终值包含本金，投资收益只算增量。"
+ ],
+ "T-CONT-COMP": [
+  "/kənˈtɪnjuəs kəmˈpaʊndɪŋ/",
+  "把一年内的计息次数推到无限多次得到的数学极限。以连续复利年率 5% 计息，100 元一年后约为 105.13 元。与普通年复利比较时应先换成相同期间的增长倍数。"
+ ],
+ "T-STATED-RATE": [
+  "/ˈsteɪtɪd ˈænjuəl ˈɹeɪt/",
+  "在分期计息的报价中，通常等于每期利率乘以全年期数。每月 1% 对应名义年率 12%，没有把月内利息继续滚存算进去。此处的名义与扣除通胀语境下的名义含义不同。"
+ ],
+ "T-EAR": [
+  "/ɪˈfɛktɪv ˈænjuəl ˈɹeɪt/",
+  "把一年内所有复利效果合并后得到的实际增长比例。每月计息 1%，一年增长约 12.68%。它能对齐复利频率，但若现金流中另有手续费，还要把费用纳入计算。"
+ ],
+ "T-PV": [
+  "/ˈpɹɛzənt ˈvælju/",
+  "按给定折现率计算，一笔或一组未来收款在今天值多少钱。一年后收 105 元，折现率 5% 时现值是 100 元。相同的未来收款，要求回报率越高，正现金流的现值越低。"
+ ],
+ "T-DISCOUNT-RATE": [
+  "/ˈdɪskaʊnt ˈɹeɪt/",
+  "将未来收款换成今天价值时使用的每期要求回报率。按 10% 而非 5% 折现，一年后 110 元的现值会从约 104.76 元降到 100 元。利率的币种、风险和期间要与现金流匹配。"
+ ],
+ "T-OPP-COST": [
+  "/ˌɑpɝˈtunəti ˈkɑst/",
+  "选择一个方案时放弃的最佳可行替代方案的价值。拿 1 万元提前还贷，就失去了这笔钱原可取得的收益和备用流动性。比较时要对齐风险、期限和税费。"
+ ],
+ "T-ORD-ANNUITY": [
+  "/ˈɔɹdəˌnɛɹi əˈnuəti/",
+  "每隔相同时间在期末收付相同金额的有限现金流。月末还贷 12 次，第一笔在一个月后，估值日没有立即支付。若首笔今天支付，折现期数就少一期。"
+ ],
+ "T-ANNUITY-DUE": [
+  "/əˈnuəti du/",
+  "每个计息期一开始就收付等额款项。今天先付首月租金，连续付 12 个月，最后一笔在第 12 个月初，即距今天 11 个月。相对期末支付，每笔都提前一期。"
+ ],
+ "T-PERPETUITY": [
+  "/ˌpɝpəˈtuəti/",
+  "按固定间隔无限期支付等额款项的模型。若第一笔在一年后，每年支付 5 元，折现率恒为 8%，现值为 62.5 元。公式要求正折现率，也不保证现实中的付款一定持续。"
+ ],
+ "T-GROWING-ANNUITY": [
+  "/ˈɡɹoʊɪŋ əˈnuəti/",
+  "在有限期内，每期金额按固定比例变化。第一年末收 100 元、之后每年增长 3%，第二年就是 103 元。建模要区分首笔金额、增长率和折现率，不能用总金额除以期数代替。"
+ ],
+ "T-AMORTIZING": [
+  "/ˈæmɚtaɪzɪŋ ˈloʊn/",
+  "每期付款含利息和部分本金，未还本金逐期下降。等额本息是其中一种安排，固定利率下月供不变，利息占比逐渐降低。分期摊还也可以采取等额本金等方式。"
+ ],
+ "T-PREPAYMENT": [
+  "/pɹiˈpeɪmənt/",
+  "在约定还款日之前归还部分或全部本金。偿还后未来利息通常随剩余本金下降。要分清缩短期限和降低月供两种方案，还要考虑提前还款费用与应急资金需求。"
+ ]
+};
+for (const t of window.FIN.units.U01.terms) [t.ipa,t.def_zh]=words[t.id];
+}
